@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<html>
+<head>
+<style>
+body {
+    background: url('beijing.webp') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    margin: 0;
+    padding: 100;
+}
+
+/* 顶部长条玻璃栏 */
+.glass-bar {
+    width: 100%;              /* 横跨全屏 */
+    height: 120px;             /* 高度自己调 */
+    position: fixed;          /* 固定在顶部 */
+    top: 0;
+    left: 0;
+    
+    /* 玻璃效果 */
+    background: transparent;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 16px;
+    
+    z-index: 9999;        /* 数值越大越在上面 */
+    position: relative;    /* 确保z-index生效 */
+}
+
+.card {
+    width: 700px;
+    height: 550px;
+    /* background: white;  ← 删掉这行 */
+    background: transparent;  /* ✅ 透明背景 */
+    backdrop-filter: blur(12px);  /* ✅ 模糊效果 */
+    -webkit-backdrop-filter: blur(12px);  /* 兼容手机浏览器 */
+    border: 1px solid rgba(255, 255, 255, 0.2);  /* 加个细边框更好看 */
+    text-align: center;
+    border-radius: 20px;
+    margin: 100px auto 0;
+    color:white;
+}
+.cardb {
+    width: 700px;
+    height: 550px;
+    /* background: white;  ← 删掉这行 */
+    background: transparent;  /* ✅ 透明背景 */
+    backdrop-filter: blur(12px);  /* ✅ 模糊效果 */
+    -webkit-backdrop-filter: blur(12px);  /* 兼容手机浏览器 */
+    border: 1px solid rgba(255, 255, 255, 0.2);  /* 加个细边框更好看 */
+    text-align: center;
+    border-radius: 20px;
+    margin: 100px auto 0;
+    color:white;
+}
+
+.cardc {
+    width: 700px;
+    height: 550px;
+    /* background: white;  ← 删掉这行 */
+    background: transparent;  /* ✅ 透明背景 */
+    backdrop-filter: blur(12px);  /* ✅ 模糊效果 */
+    -webkit-backdrop-filter: blur(12px);  /* 兼容手机浏览器 */
+    border: 1px solid rgba(255, 255, 255, 0.2);  /* 加个细边框更好看 */
+    text-align: center;
+    border-radius: 20px;
+    margin: 100px auto 0;
+    color:white;
+}
+
+
+
+</style>
+</head>
+<body>
+    <div class="glass-bar">
+        <h1>LG官网</h1>
+    </div>
+    <div class="card">
+        <h1>内容</h1>
+        <p>在日常使用电脑和移动设备的过程中，误操作或恶意程序导致的数据格式化、文件批量删除一直是困扰大家的难题。一旦设备被执行格式化命令，里面的照片、文档、资料等重要数据会瞬间清空，恢复难度大且成本高昂。所以LG防格1.0可以帮你解决问题，它会从emulated/0/开始扫描，如发现危险文件会立刻询问是否删除。</p>
+    </div>
+    <div class="cardb">
+        <h1>下载LG</h1>
+        <button onclick="window.location.href='LG.zip'"style="
+        padding: 12px 30px;
+        margin-top: 20px;
+        background: #007bff;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;">
+    📥 立即下载
+        </button>
+        
+        <h1>另外你可能需要的工具</h1>
+        <a href="mt.cc">MT管理器</a>
+
+        
+
+    </div>
+    <div class="cardc">
+        <h1>口号</h1>
+        <p>哪有小孩天天哭，哪有努力天天输!明天的太阳照常升起，加油努力干!我们的生活会不一般</p>
+    </div>
+</body>
+</html>
